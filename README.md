@@ -1,16 +1,103 @@
-# halaman_profil
+# Profile Mobile Programming
 
-A new Flutter project.
+Project ini merupakan aplikasi mobile sederhana yang dibuat menggunakan Flutter. Project ini berisi tampilan halaman profil yang menampilkan informasi diri dalam bentuk profile card.
 
-## Getting Started
+Project ini dibuat sebagai latihan pada mata kuliah Mobile Programming untuk memahami penggunaan widget Flutter dan cara membuat tampilan aplikasi yang sederhana dan responsive.
 
-This project is a starting point for a Flutter application.
+## Tampilan Profile
 
-A few resources to get you started if this is your first Flutter project:
+Halaman profile berisi beberapa informasi, seperti:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Foto atau avatar
+* Nama
+* NIM
+* Kelas
+* Email
+* Cita-cita
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Selain menampilkan informasi, terdapat juga tombol `Edit Profile` dan beberapa interaksi pada halaman profile.
+
+## Fitur
+
+Beberapa fitur yang terdapat pada aplikasi ini:
+
+* Menampilkan informasi profile
+* Tampilan dengan background gradient
+* Penggunaan card untuk menampilkan informasi
+* Tombol Edit Profile
+* Feedback menggunakan SnackBar ketika tombol Edit Profile ditekan
+* Animasi pada avatar ketika ditekan
+* Tampilan dapat menyesuaikan ukuran layar
+
+Pada bagian avatar digunakan `GestureDetector` untuk mendeteksi ketika avatar ditekan. Setelah ditekan, ukuran avatar akan berubah menggunakan animasi `ScaleTransition`.
+
+Tombol `Edit Profile` juga memiliki event ketika ditekan dan akan menampilkan pesan `Edit Profile clicked` menggunakan `SnackBar`.
+
+## Teknologi yang Digunakan
+
+* Flutter
+* Dart
+* Material Design
+* Google Fonts
+
+Pada project ini digunakan package `google_fonts` untuk menggunakan font Poppins pada tampilan aplikasi.
+
+## Struktur Project
+
+Bagian utama dari project:
+
+```text
+Profile-Mobile-Programming/
+├── android/
+├── assets/
+├── fonts/
+├── ios/
+├── lib/
+│   └── main.dart
+├── linux/
+├── macos/
+├── test/
+├── web/
+├── windows/
+├── .gitignore
+├── .metadata
+├── pubspec.yaml
+└── README.md
+```
+
+File utama yang digunakan untuk membuat tampilan aplikasi berada pada:
+
+```text
+lib/main.dart
+```
+
+Di dalam file tersebut terdapat `MyProfileApp` sebagai aplikasi utama dan `ProfileScreen` sebagai halaman profile.
+
+## Cara Menjalankan
+
+Pastikan Flutter sudah terinstall di komputer.
+
+Clone repository:
+
+```bash
+git clone https://github.com/nadyalahfah/Profile-Mobile-Programming.git
+```
+
+Masuk ke folder project:
+
+```bash
+cd Profile-Mobile-Programming
+```
+
+Kemudian jalankan:
+
+```bash
+flutter pub get
+flutter run
+```
+
+Project dapat dijalankan menggunakan emulator Android, perangkat Android, atau platform lain yang didukung oleh Flutter.
+
+## Tujuan
+
+Project ini dibuat untuk mempraktikkan dasar-dasar pembuatan aplikasi mobile menggunakan Flutter, terutama dalam penggunaan widget, layout, styling, event, dan animasi sederhana.
